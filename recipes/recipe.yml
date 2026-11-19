@@ -81,7 +81,6 @@ modules:
   - type: script
     scripts:
       - fonts.sh # Material Symbols / nerd Noto / librebarcode - not packaged in Fedora
-      - rembg.sh # pipx install rembg, for the lock screen's fg-isolation effect
 
   - type: files
     files:
